@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
 <diagram id="single-1" name="폐색수속로직"><mxGraphModel grid="1" gridSize="7" page="1" pageScale="1" pageWidth="855" pageHeight="1015" background="#ffffff"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
-<mxCell id="v1" value="상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry"/></mxCell>
+<mxCell id="v1" value="단선 상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry"/></mxCell>
 <mxCell id="v2" value="1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="0" y="66" width="23" height="17" as="geometry"/></mxCell>
 <mxCell id="e3" style="endArrow=none;startArrow=none;rounded=0;strokeWidth=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="28" y="88" as="sourcePoint"/><mxPoint x="840" y="88" as="targetPoint"/></mxGeometry></mxCell>
 <mxCell id="v4" value="PEER.ZR" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="48" y="59" width="70" height="15" as="geometry"/></mxCell>
@@ -137,7 +137,7 @@
 <mxCell id="e135" style="endArrow=none;startArrow=none;rounded=0;strokeWidth=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="28" y="63" as="sourcePoint"/><mxPoint x="28" y="910" as="targetPoint"/></mxGeometry></mxCell>
 </root></mxGraphModel></diagram>
 <diagram id="single-2" name="신호제어로직"><mxGraphModel grid="1" gridSize="7" page="1" pageScale="1" pageWidth="855" pageHeight="1743" background="#ffffff"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
-<mxCell id="v1" value="상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry"/></mxCell>
+<mxCell id="v1" value="단선 상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry"/></mxCell>
 <mxCell id="v2" value="1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="0" y="66" width="23" height="17" as="geometry"/></mxCell>
 <mxCell id="e3" style="endArrow=none;startArrow=none;rounded=0;strokeWidth=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="28" y="88" as="sourcePoint"/><mxPoint x="840" y="88" as="targetPoint"/></mxGeometry></mxCell>
 <mxCell id="v4" value="GNU" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="48" y="59" width="70" height="15" as="geometry"/></mxCell>
@@ -456,7 +456,7 @@
 <mxCell id="e317" style="endArrow=none;startArrow=none;rounded=0;strokeWidth=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="28" y="63" as="sourcePoint"/><mxPoint x="28" y="1638" as="targetPoint"/></mxGeometry></mxCell>
 </root></mxGraphModel></diagram>
 <diagram id="single-3" name="신호현시로직"><mxGraphModel grid="1" gridSize="7" page="1" pageScale="1" pageWidth="855" pageHeight="680" background="#ffffff"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
-<mxCell id="v1" value="상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry"/></mxCell>
+<mxCell id="v1" value="단선 상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry"/></mxCell>
 <mxCell id="v2" value="1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="0" y="66" width="23" height="17" as="geometry"/></mxCell>
 <mxCell id="e3" style="endArrow=none;startArrow=none;rounded=0;strokeWidth=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="28" y="88" as="sourcePoint"/><mxPoint x="840" y="88" as="targetPoint"/></mxGeometry></mxCell>
 <mxCell id="v4" value="GE1U" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="48" y="59" width="70" height="15" as="geometry"/></mxCell>
@@ -589,7 +589,7 @@
 <mxCell id="e131" style="endArrow=none;startArrow=none;rounded=0;strokeWidth=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="28" y="63" as="sourcePoint"/><mxPoint x="28" y="575" as="targetPoint"/></mxGeometry></mxCell>
 </root></mxGraphModel></diagram>
 <diagram id="single-4" name="ATS제어"><mxGraphModel grid="1" gridSize="7" page="1" pageScale="1" pageWidth="855" pageHeight="529" background="#ffffff"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
-<mxCell id="v1" value="상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry"/></mxCell>
+<mxCell id="v1" value="단선 상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry"/></mxCell>
 <mxCell id="e2" style="endArrow=none;startArrow=none;rounded=0;strokeWidth=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="28" y="88" as="sourcePoint"/><mxPoint x="840" y="88" as="targetPoint"/></mxGeometry></mxCell>
 <mxCell id="v3" value="1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="1" y="66" width="23" height="17" as="geometry"/></mxCell>
 <mxCell id="v4" value="BL1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="47" y="59" width="84" height="15" as="geometry"/></mxCell>
@@ -685,7 +685,7 @@
 <mxCell id="e94" style="endArrow=none;startArrow=none;rounded=0;strokeWidth=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="28" y="63" as="sourcePoint"/><mxPoint x="28" y="467" as="targetPoint"/></mxGeometry></mxCell>
 </root></mxGraphModel></diagram>
 <diagram id="single-5" name="경보제어"><mxGraphModel grid="1" gridSize="7" page="1" pageScale="1" pageWidth="855" pageHeight="503" background="#ffffff"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
-<mxCell id="v1" value="상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry"/></mxCell>
+<mxCell id="v1" value="단선 상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry"/></mxCell>
 <mxCell id="e2" style="endArrow=none;startArrow=none;rounded=0;strokeWidth=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="28" y="88" as="sourcePoint"/><mxPoint x="840" y="88" as="targetPoint"/></mxGeometry></mxCell>
 <mxCell id="v3" value="1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="1" y="66" width="23" height="17" as="geometry"/></mxCell>
 <mxCell id="v4" value="EH_EMS" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="47" y="59" width="84" height="15" as="geometry"/></mxCell>
@@ -746,7 +746,7 @@
 <mxCell id="e67" style="endArrow=none;startArrow=none;rounded=0;strokeWidth=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="28" y="63" as="sourcePoint"/><mxPoint x="28" y="441" as="targetPoint"/></mxGeometry></mxCell>
 </root></mxGraphModel></diagram>
 <diagram id="single-6" name="통신제어(수신)"><mxGraphModel grid="1" gridSize="7" page="1" pageScale="1" pageWidth="855" pageHeight="482" background="#ffffff"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
-<mxCell id="v1" value="상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry"/></mxCell>
+<mxCell id="v1" value="단선 상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry"/></mxCell>
 <mxCell id="e2" style="endArrow=none;startArrow=none;rounded=0;strokeWidth=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="28" y="88" as="sourcePoint"/><mxPoint x="840" y="88" as="targetPoint"/></mxGeometry></mxCell>
 <mxCell id="v3" value="1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="1" y="66" width="23" height="17" as="geometry"/></mxCell>
 <mxCell id="v4" value="TestSW" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="47" y="59" width="84" height="15" as="geometry"/></mxCell>
@@ -818,7 +818,7 @@
 <mxCell id="e198" style="endArrow=none;startArrow=none;rounded=0;strokeWidth=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="28" y="63" as="sourcePoint"/><mxPoint x="28" y="450" as="targetPoint"/></mxGeometry></mxCell>
 </root></mxGraphModel></diagram>
 <diagram id="single-7" name="통신제어(송신)"><mxGraphModel grid="1" gridSize="7" page="1" pageScale="1" pageWidth="855" pageHeight="632" background="#ffffff"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
-<mxCell id="v1" value="상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry"/></mxCell>
+<mxCell id="v1" value="단선 상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry"/></mxCell>
 <mxCell id="e2" style="endArrow=none;startArrow=none;rounded=0;strokeWidth=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="28" y="88" as="sourcePoint"/><mxPoint x="840" y="88" as="targetPoint"/></mxGeometry></mxCell>
 <mxCell id="v3" value="1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="1" y="66" width="23" height="17" as="geometry"/></mxCell>
 <mxCell id="v4" value="TestSW" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="47" y="59" width="84" height="15" as="geometry"/></mxCell>
@@ -930,7 +930,7 @@
 <diagram id="single-8" name="고장정보로직"><mxGraphModel grid="1" gridSize="7" page="1" pageScale="1" pageWidth="855" pageHeight="372" background="#ffffff"><root>
 <mxCell id="0" />
 <mxCell id="1" parent="0" />
-<mxCell id="v1" value="상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry" /></mxCell>
+<mxCell id="v1" value="단선 상/하행 공통" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=left;" parent="1" vertex="1"><mxGeometry x="28" y="4" width="805" height="52" as="geometry" /></mxCell>
 <mxCell id="e2" style="endArrow=none;startArrow=none;rounded=0;strokeWidth=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="28" y="88" as="sourcePoint" /><mxPoint x="840" y="88" as="targetPoint" /></mxGeometry></mxCell>
 <mxCell id="v3" value="1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="1" y="66" width="23" height="17" as="geometry" /></mxCell>
 <mxCell id="v4" value="FP2" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;align=center;" parent="1" vertex="1"><mxGeometry x="47" y="59" width="84" height="15" as="geometry" /></mxCell>
