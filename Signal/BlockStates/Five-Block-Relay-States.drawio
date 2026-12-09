@@ -3669,7 +3669,7 @@
       <mxCell id="train5stripe" parent="train5" vertex="1" style="fillColor=#cb3036;strokeColor=none;" value="">
         <mxGeometry as="geometry" x="1" y="15" width="54" height="2" />
       </mxCell>
-      <mxCell id="caption" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;" value="열차 운행에 따른 신호 현시별 동작 상태 (4현시)">
+      <mxCell id="caption" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;" value="열차 이동에 따른 4현시 신호 현시도">
         <mxGeometry as="geometry" x="35" y="1047" width="760" height="31" />
       </mxCell>
     </root>
