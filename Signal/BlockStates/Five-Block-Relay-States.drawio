@@ -713,12 +713,12 @@
       </root>
     </mxGraphModel>
   </diagram>
-<diagram id="train-movement" name="열차 이동에 따른 신호 현시도">
+<diagram id="train-movement" name="열차 이동에 따른 5현시 신호 현시도">
   <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="830" pageHeight="1100" background="#ffffff">
     <root>
       <mxCell id="0" />
       <mxCell id="1" parent="0" />
-      <mxCell id="title" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;" value="1.6. 열차 이동에 따른 신호 현시도">
+      <mxCell id="title" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;" value="열차 이동에 따른 5현시 신호 현시도">
         <mxGeometry as="geometry" x="30" y="12" width="740" height="40" />
       </mxCell>
       <mxCell id="rail0" parent="1" edge="1" style="endArrow=none;startArrow=none;strokeColor=#111111;strokeWidth=3;">
@@ -2233,7 +2233,7 @@
       <mxCell id="train5stripe" parent="train5" vertex="1" style="fillColor=#cb3036;strokeColor=none;" value="">
         <mxGeometry as="geometry" x="1" y="15" width="54" height="2" />
       </mxCell>
-      <mxCell id="caption" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;" value="그림 7  열차 이동에 따른 신호 현시도">
+      <mxCell id="caption" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;" value="열차 이동에 따른 5현시 신호 현시도">
         <mxGeometry as="geometry" x="35" y="1047" width="760" height="31" />
       </mxCell>
     </root>
@@ -2244,7 +2244,7 @@
     <root>
       <mxCell id="0" />
       <mxCell id="1" parent="0" />
-      <mxCell id="title" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;" value="2.2. 열차 이동에 따른 4현시 신호 현시도">
+      <mxCell id="title" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;" value="열차 이동에 따른 4현시 신호 현시도">
         <mxGeometry as="geometry" x="30" y="12" width="740" height="40" />
       </mxCell>
       <mxCell id="rail0" parent="1" edge="1" style="endArrow=none;startArrow=none;strokeColor=#111111;strokeWidth=3;">
@@ -3669,7 +3669,7 @@
       <mxCell id="train5stripe" parent="train5" vertex="1" style="fillColor=#cb3036;strokeColor=none;" value="">
         <mxGeometry as="geometry" x="1" y="15" width="54" height="2" />
       </mxCell>
-      <mxCell id="caption" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;" value="그림 26  열차 운행에 따른 신호 현시별 동작 상태 (4현시)">
+      <mxCell id="caption" parent="1" vertex="1" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;" value="열차 운행에 따른 신호 현시별 동작 상태 (4현시)">
         <mxGeometry as="geometry" x="35" y="1047" width="760" height="31" />
       </mxCell>
     </root>
